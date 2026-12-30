@@ -1,0 +1,12 @@
+# Local build helpers and preview artifacts
+.tools/
+.preview/
+__pycache__/
+*.pyc
+*.part
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

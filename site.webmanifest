@@ -1,0 +1,19 @@
+{
+  "name": "折线之间 · YYC558 的个人博客",
+  "short_name": "折线之间",
+  "description": "在噪声里，写下一点秩序。这里是 YYC558 的个人博客。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c0c0b",
+  "theme_color": "#0c0c0b",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>折线之间 · YYC558 的个人博客</title>
+    <link>https://yyc558.github.io/</link>
+    <description>在噪声里，写下一点秩序。这里是 YYC558 的个人博客，记录生活、创作与那些值得停下来想想的小事。</description>
+    <language>zh-CN</language>
+    <copyright>© 2026 YYC558</copyright>
+    <lastBuildDate>Wed, 30 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yyc558.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>把生活调成手动模式</title>
+      <link>https://yyc558.github.io/posts/manual-mode.html</link>
+      <guid isPermaLink="true">https://yyc558.github.io/posts/manual-mode.html</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+      <category>随笔</category>
+      <description>当一切都在自动播放，我决定把几个按钮拿回自己手里：什么时候起床、看什么、以及为什么而高兴。</description>
+    </item>
+    <item>
+      <title>一张噪点图，如何成为这间博客的房间</title>
+      <link>https://yyc558.github.io/posts/noise-and-order.html</link>
+      <guid isPermaLink="true">https://yyc558.github.io/posts/noise-and-order.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+      <category>设计</category>
+      <description>它没有留白，甚至有点吵闹。但正是这张黑白图案，让这间博客有了自己的性格。</description>
+    </item>
+    <item>
+      <title>我的桌面，只剩三样东西</title>
+      <link>https://yyc558.github.io/posts/three-things-on-my-desk.html</link>
+      <guid isPermaLink="true">https://yyc558.github.io/posts/three-things-on-my-desk.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+      <category>生活</category>
+      <description>东西越少，注意力越有地方落脚。一次小小的桌面整理，最后变成了一场关于“需要”的练习。</description>
+    </item>
+    <item>
+      <title>允许自己写得很烂</title>
+      <link>https://yyc558.github.io/posts/permission-to-write-badly.html</link>
+      <guid isPermaLink="true">https://yyc558.github.io/posts/permission-to-write-badly.html</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
+      <category>随笔</category>
+      <description>拖延常常不是因为懒，而是太想一次就写好。先写出一堆废话，可能是对完美主义最温柔的反抗。</description>
+    </item>
+  </channel>
+</rss>
