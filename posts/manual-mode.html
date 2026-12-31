@@ -33,6 +33,7 @@
   <link rel="preload" href="/assets/fonts/NotoSerifSC-900.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/redesign.css">
   <link rel="alternate" type="application/rss+xml" title="折线之间 · RSS" href="/feed.xml">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
@@ -65,9 +66,32 @@
 <body class="page-post" data-page="post">
   <a class="skip-link" href="#main">跳到正文</a>
   <div class="site-backdrop" aria-hidden="true"></div>
+  <svg class="svg-filters" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="torn-edge" x="-18%" y="-18%" width="136%" height="136%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.026 0.043" numOctaves="3" seed="9" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+    <filter id="torn-edge-alt" x="-18%" y="-18%" width="136%" height="136%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035 0.028" numOctaves="2" seed="23" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="17" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+    <filter id="torn-edge-soft" x="-24%" y="-24%" width="148%" height="148%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.055 0.07" numOctaves="2" seed="15" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="10" xChannelSelector="G" yChannelSelector="R"></feDisplacementMap>
+    </filter>
+    <filter id="torn-edge-coarse" x="-16%" y="-16%" width="132%" height="132%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.014 0.024" numOctaves="3" seed="31" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="26" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </defs>
+</svg>
+  <div class="site-character" aria-hidden="true">
+  <img src="/assets/images/character-cutout.webp" alt="" width="980" height="803">
+</div>
   <header class="site-header">
     <div class="shell">
-      <nav class="nav" aria-label="主导航">
+      <div class="torn-frame torn-frame--nav"><nav class="nav" aria-label="主导航">
         <a class="brand" href="/" aria-label="折线之间 · 返回首页"><span class="brand__mark" aria-hidden="true">✦</span><span class="brand__text"><span class="brand__name">折线之间</span><span class="brand__sub">YYC558 / PERSONAL BLOG</span></span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
           <span class="nav-toggle__label">菜单</span>
@@ -79,7 +103,7 @@
           <li><a href="/about.html">关于</a></li>
           <li><a class="nav-cta" href="/feed.xml">RSS <span aria-hidden="true">↗</span></a></li>
         </ul>
-      </nav>
+      </nav></div>
     </div>
   </header>
 
@@ -109,7 +133,7 @@
 
     <section class="article-section" aria-label="文章正文">
       <div class="shell">
-        <article class="article-sheet" data-article>
+        <div class="torn-frame torn-frame--article"><article class="article-sheet" data-article>
           <div class="article-body">
 <p class="lead">上周三傍晚，我在等电梯。电梯没来，手机里的短视频已经自动播完了三条。进家门时，我突然想不起刚才看了什么，只记得背景音乐很吵。</p>
 <p>那一刻我意识到，很多时候我的生活就像被设成了“自动播放”：醒来先摸手机，吃饭时顺手点开推荐，睡前明明困了，还要再刷五分钟。没有人逼我，但每一个动作都顺畅得像排练过。</p>
@@ -136,14 +160,14 @@
               <span class="article-tags__label">标签</span><span class="article-tag">#注意力</span><span class="article-tag">#生活</span><span class="article-tag">#慢下来</span>
             </div>
             <button class="copy-link" type="button" data-copy-url="https://yyc558.github.io/posts/manual-mode.html">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.8a4.2 4.2 0 0 0 6 0l3.2-3.2a4.2 4.2 0 0 0-6-6L11.4 6.4"></path><path d="M14 10.2a4.2 4.2 0 0 0-6 0l-3.2 3.2a4.2 4.2 0 0 0 6 6l1.8-1.8"></path></svg>
+              <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.8a4.2 4.2 0 0 0 6 0l3.2-3.2a4.2 4.2 0 0 0-6-6L11.4 6.4"></path><path d="M14 10.2a4.2 4.2 0 0 0-6 0l-3.2 3.2a4.2 4.2 0 0 0 6 6l1.8-1.8"></path></svg>
               <span data-copy-label>复制文章链接</span>
             </button>
           </footer>
-        </article>
+        </article></div>
         <nav class="post-nav" aria-label="继续阅读">
-          <a class="post-nav__item" href="/posts/noise-and-order.html"><span class="post-nav__label">← PREVIOUS / 更早一篇</span><span class="post-nav__title">一张噪点图，如何成为这间博客的房间</span></a>
-          <span class="post-nav__item post-nav__item--empty">已经是最新的一篇了</span>
+          <div class="torn-frame torn-frame--post-nav"><a class="post-nav__item" href="/posts/noise-and-order.html"><span class="post-nav__label">← PREVIOUS / 更早一篇</span><span class="post-nav__title">一张噪点图，如何成为这间博客的房间</span></a></div>
+          <div class="torn-frame torn-frame--post-nav"><span class="post-nav__item post-nav__item--empty">已经是最新的一篇了</span></div>
         </nav>
         <div class="post-back">
           <a class="btn btn--glass" href="/archive.html"><span class="btn__arrow" aria-hidden="true">←</span> 返回全部文章</a>

@@ -205,7 +205,8 @@
           return haystack.indexOf(term) !== -1;
         });
         var show = inCategory && inSearch;
-        item.hidden = !show;
+        var hideTarget = item.closest ? item.closest(".torn-frame") || item : item;
+        hideTarget.hidden = !show;
         if (show) visible += 1;
       });
 
